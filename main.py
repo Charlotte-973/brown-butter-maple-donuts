@@ -1,5 +1,6 @@
 import os
 
+# Brown-Butter Maple Donuts: the recipe text below is the entry; main() writes it verbatim.
 TEXT = """Brown-Butter Maple Donuts (12 rings)
 Dough: 500g bread flour, 60g sugar, 7g instant yeast, 5g fine salt, 1 tsp cardamom, 240ml milk at 40°C, 2 eggs (100g), 60g browned butter (melt till amber, cool), 1 tsp vanilla; oil to fry.
 Glaze: 200g icing sugar, 60ml maple syrup, 30ml milk, pinch salt; flaky salt.
